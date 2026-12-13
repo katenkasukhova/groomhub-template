@@ -24,6 +24,10 @@ body{font-family:Manrope,Arial,sans-serif}body h1,body h2,body h3,body .brand{fo
 /* На клиентской версии не показываем служебные номера разделов. */
 .sec>.tag,.cta>.tag{display:none}
 </style>
+<style>
+/* Галерея: асимметричная сетка, чтобы снимки читались как живой салонный альбом. */
+.gallery{grid-template-columns:repeat(3,1fr);grid-auto-rows:220px;grid-auto-flow:dense}.gallery img,.gallery img:first-child{width:100%;height:100%;grid-row:auto;object-fit:cover}.gallery .gallery-tall{grid-row:span 2}.gallery .gallery-wide{grid-column:span 2}.gallery .gallery-featured{grid-row:span 2}@media(max-width:720px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.gallery .gallery-wide{grid-column:span 2}}@media(max-width:540px){.gallery{grid-template-columns:1fr;grid-auto-rows:240px}.gallery .gallery-wide,.gallery .gallery-tall,.gallery .gallery-featured{grid-column:auto;grid-row:auto}}
+</style>
 </head>
 <body data-style="hybrid">
 <div class="styles"><div class="wrap">
@@ -94,7 +98,8 @@ document.querySelector('.faq').innerHTML=faqs.map((item,index)=>`<details${index
 
 const gallery=document.querySelector('#gallery');
 faqSection.before(gallery);gallery.querySelector('.tag').textContent='04 · Работы';
-gallery.querySelector('.gallery').innerHTML=Array.from({length:11},(_,index)=>`<img src="assets/photos/photo-${index+1}.jpg" alt="Гость GroomHub после ухода">`).join('');
+const galleryPhotos=[['photo-1.jpg','gallery-tall'],['photo-2.jpg',''],['photo-3.jpg',''],['photo-4.jpg','gallery-wide'],['photo-5.jpg',''],['photo-6.jpg','gallery-tall'],['photo-7.jpg',''],['photo-9.jpg','gallery-wide'],['photo-10.jpg',''],['photo-11.jpg','gallery-featured']];
+gallery.querySelector('.gallery').innerHTML=galleryPhotos.map(([image,layout])=>`<img class="${layout}" src="assets/photos/${image}" alt="Гость GroomHub после ухода">`).join('');
 
 const reviews=[
  {author:'Павел З.',text:'Долго искал груминг-центр, где смогут привести в порядок нашего кокер-спаниеля после дачного сезона. Колтуны были страшные, я думал, придётся стричь налысо. Но мастер Валерия не только распутала шерсть, сохранив длину, но и сделала шикарную модельную стрижку. Очень порадовали прозрачный прайс и спокойная атмосфера.',images:[]},
