@@ -64,6 +64,11 @@ nav{font-size:inherit}.gallery img{cursor:zoom-in;transition:transform .2s ease,
 /* Первый экран: действия и режим работы читаются сразу, без поиска контактов. */
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.hero-actions .btn{font-size:18px}.hero-actions .btn-secondary{background:#fff;color:var(--ink);border:1px solid #cbddec;box-shadow:none}.hero-hours{margin:17px 0 0;color:#637087;font-size:17px}@keyframes pet-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@media(prefers-reduced-motion:no-preference){.hero .art img{animation:pet-float 4.5s ease-in-out infinite}}@media(max-width:540px){.hero-actions{gap:10px}.hero-actions .btn{width:100%;text-align:center}.hero-hours{text-align:center}}
 </style>
+<style>
+/* Второй экран: четыре конкретных основания выбрать салон. */
+.benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.benefits .card{min-height:220px;padding:27px}.benefits .card:nth-child(n){background:#ffffffd9}.benefit-icon{display:grid;place-items:center;width:42px;height:42px;margin:0 0 16px;color:var(--pink);font:900 38px/1 Georgia,serif}.benefits h3{margin-bottom:12px}@media(max-width:720px){.benefits{grid-template-columns:1fr}.benefits .card{min-height:0}}
+body[data-style="watercolor"] .benefit-icon{color:#d99ab0;text-shadow:2px 2px 10px #d99ab055}body[data-style="doodle"] .benefit-icon{font-family:Arial,sans-serif;color:#ff784f}body[data-style="doodle"] .benefits .card:nth-child(n){background:#fff}
+</style>
 </head>
 <body data-style="watercolor">
 <div class="styles"><div class="wrap">
@@ -74,11 +79,11 @@ nav{font-size:inherit}.gallery img{cursor:zoom-in;transition:transform .2s ease,
 <p class="lead">Профессиональный груминг для собак и кошек. От первой стрижки щенка до комплексного ухода за взрослым питомцем.</p>
 <div class="hero-actions"><a class="btn" href="#contact">Записаться на груминг</a><a class="btn btn-secondary" href="tel:+79772687492">Позвонить</a></div><p class="hero-hours">Ежедневно с 10:00 до 20:00</p>
 </div>
-<div class="art"><img src="assets/illustrations/service-bath-dry-cold-watercolor.png"></div></section><section class="sec"><div class="bento">
-<article class="card"><h3>&#1041;&#1077;&#1079; &#1089;&#1087;&#1077;&#1096;&#1082;&#1080; &#1080; &#1089;&#1090;&#1088;&#1077;&#1089;&#1089;&#1072;</h3>
-<p>&#1047;&#1085;&#1072;&#1082;&#1086;&#1084;&#1080;&#1084;&#1089;&#1103; &#1089; &#1087;&#1080;&#1090;&#1086;&#1084;&#1094;&#1077;&#1084;, &#1086;&#1073;&#1089;&#1091;&#1078;&#1076;&#1072;&#1077;&#1084; &#1088;&#1077;&#1079;&#1091;&#1083;&#1100;&#1090;&#1072;&#1090; &#1080; &#1087;&#1086;&#1076;&#1073;&#1080;&#1088;&#1072;&#1077;&#1084; &#1087;&#1086;&#1076;&#1093;&#1086;&#1076;&#1103;&#1097;&#1080;&#1081; &#1090;&#1077;&#1084;&#1087;.</p></article><article class="card"><h3>&#1056;&#1103;&#1076;&#1086;&#1084; &#1089; &#1076;&#1086;&#1084;&#1086;&#1084;</h3>
-<p>&#1059;&#1076;&#1086;&#1073;&#1085;&#1086; &#1079;&#1072;&#1075;&#1083;&#1103;&#1085;&#1091;&#1090;&#1100; &#1087;&#1086; &#1087;&#1091;&#1090;&#1080; &#1086;&#1090; &#1084;&#1077;&#1090;&#1088;&#1086; &#1050;&#1086;&#1085;&#1100;&#1082;&#1086;&#1074;&#1086;.</p></article><article class="card"><h3>&#1059;&#1093;&#1086;&#1076; &#1074; &#1076;&#1077;&#1090;&#1072;&#1083;&#1103;&#1093;</h3>
-<p>&#1064;&#1077;&#1088;&#1089;&#1090;&#1100;, &#1083;&#1072;&#1087;&#1099;, &#1091;&#1096;&#1080; &#1080; &#1082;&#1086;&#1075;&#1090;&#1080; &mdash; &#1074;&#1089;&#1105; &#1074; &#1086;&#1076;&#1085;&#1086;&#1084; &#1074;&#1080;&#1079;&#1080;&#1090;&#1077;.</p></article>
+<div class="art"><img src="assets/illustrations/service-bath-dry-cold-watercolor.png"></div></section><section class="sec"><div class="bento benefits">
+<article class="card"><span class="benefit-icon" aria-hidden="true">♡</span><h3>Учитываем характер питомца</h3><p>Даём время освоиться и делаем паузы при необходимости.</p></article>
+<article class="card"><span class="benefit-icon" aria-hidden="true">✂</span><h3>Комплексный уход</h3><p>Шерсть, когти, уши и лапки за один визит.</p></article>
+<article class="card"><span class="benefit-icon" aria-hidden="true">▣</span><h3>Стоимость без сюрпризов</h3><p>Согласовываем цену до начала процедуры.</p></article>
+<article class="card"><span class="benefit-icon" aria-hidden="true">⌖</span><h3>В вашем районе</h3><p>Груминг-салон рядом с метро Коньково.</p></article>
 </div></section><section class="sec" id="services"><span class="tag">01 &middot; &#1059;&#1089;&#1083;&#1091;&#1075;&#1080;</span><h2>&#1059;&#1093;&#1086;&#1076;, &#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1081; &#1083;&#1077;&#1075;&#1082;&#1086; &#1074;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100;</h2>
 <div class="services">
 <article class="card service"><h3>&#1057;&#1090;&#1088;&#1080;&#1078;&#1082;&#1072; &#1089;&#1086;&#1073;&#1072;&#1082;</h3>
