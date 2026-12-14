@@ -173,7 +173,9 @@ const faqs=[
 ];
 document.querySelector('.faq').innerHTML=faqs.map((item,index)=>`<details${index===0?' open':''}><summary>${item[0]}</summary><p>${item[1]}</p></details>`).join('');
 
-const visitSteps=document.querySelector('.visit-steps'),visitIcons=['🗓️','🐕','✂️','✨'];
+const visitSteps=document.querySelector('.visit-steps'),visitIcons=['🗓️','🐕','✂️','✨'],visitCopy=[['Записываемся','Расскажите нам о питомце и своих пожеланиях. Подберём подходящее время и сориентируем по стоимости.'],['Знакомимся','Мастер знакомится с питомцем, оценивает состояние шерсти и обсуждает с вами будущую стрижку или уход.'],['Наводим красоту','Выполняем согласованные процедуры, учитывая особенности вашего питомца.'],['Любуемся результатом','Встречаем обновлённого красавчика и делимся рекомендациями по домашнему уходу.']];
+document.querySelector('.visit-intro').textContent='От записи до результата — всё спокойно и по шагам: вы заранее понимаете, что будет происходить с питомцем.';
+visitSteps.querySelectorAll('.visit-step').forEach((step,index)=>{step.querySelector('h3').textContent=visitCopy[index][0];step.querySelector('p').textContent=visitCopy[index][1]});
 visitSteps.querySelectorAll('.visit-step').forEach((step,index)=>{const icon=document.createElement('span');icon.className='visit-icon';icon.setAttribute('aria-hidden','true');icon.textContent=visitIcons[index];step.prepend(icon)});
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const visitObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');visitObserver.unobserve(entry.target)}}),{threshold:.35});visitObserver.observe(visitSteps)}else{visitSteps.classList.add('is-visible')}
 
