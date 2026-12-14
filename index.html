@@ -60,15 +60,19 @@ nav{font-size:inherit}.gallery img{cursor:zoom-in;transition:transform .2s ease,
 .styles-toggle{display:none}@media(max-width:540px){.styles .wrap{position:relative;justify-content:flex-end;overflow:visible}.styles .wrap>b{display:none}.styles-toggle{display:inline-flex;align-items:center;gap:9px;padding:9px 13px!important;font-weight:800;cursor:pointer}.styles-toggle::before{content:'☰';font-size:20px;line-height:1}.styles-options{position:absolute;top:calc(100% + 8px);right:0;display:flex;flex-direction:column;gap:7px;width:min(248px,calc(100vw - 36px));padding:10px;background:#fffffffa;border:1px solid #cbddec;border-radius:16px;box-shadow:0 15px 34px #2933482b;opacity:0;visibility:hidden;transform:translateY(-8px);pointer-events:none;transition:opacity .18s ease,transform .18s ease}.styles.is-open .styles-options{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}.styles-options button{width:100%;text-align:left}.styles.is-open .styles-toggle{background:var(--blue);color:#fff}}
 @media(min-width:541px){.styles-options{display:flex;gap:8px;align-items:center}}
 </style>
+<style>
+/* Первый экран: действия и режим работы читаются сразу, без поиска контактов. */
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.hero-actions .btn{font-size:18px}.hero-actions .btn-secondary{background:#fff;color:var(--ink);border:1px solid #cbddec;box-shadow:none}.hero-hours{margin:17px 0 0;color:#637087;font-size:17px}@keyframes pet-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@media(prefers-reduced-motion:no-preference){.hero .art img{animation:pet-float 4.5s ease-in-out infinite}}@media(max-width:540px){.hero-actions{gap:10px}.hero-actions .btn{width:100%;text-align:center}.hero-hours{text-align:center}}
+</style>
 </head>
 <body data-style="watercolor">
 <div class="styles"><div class="wrap">
 <b>&#1057;&#1090;&#1080;&#1083;&#1100;:</b><button data-style="watercolor">&#1040;&#1082;&#1074;&#1072;&#1088;&#1077;&#1083;&#1100;</button><button data-style="bento">&#1041;&#1077;&#1085;&#1090;&#1086;</button><button data-style="minimal">&#1052;&#1080;&#1085;&#1080;&#1084;&#1072;&#1083;&#1080;&#1079;&#1084;</button><button data-style="hybrid" aria-pressed="true">&#1043;&#1080;&#1073;&#1088;&#1080;&#1076;</button>
 </div></div>
 <main class="wrap"><header><b class="brand">GROOM<i>HUB</i></b><nav><a href="#services">&#1059;&#1089;&#1083;&#1091;&#1075;&#1080;</a><a href="#prices">&#1062;&#1077;&#1085;&#1099;</a><a href="#reviews">&#1054;&#1090;&#1079;&#1099;&#1074;&#1099;</a></nav><a class="btn" href="tel:+79772687492">&#1047;&#1072;&#1087;&#1080;&#1089;&#1072;&#1090;&#1100;&#1089;&#1103;</a></header><section class="hero"><div>
-<span class="tag">&#1052;&#1086;&#1089;&#1082;&#1074;&#1072; &middot; &#1055;&#1088;&#1086;&#1092;&#1089;&#1086;&#1102;&#1079;&#1085;&#1072;&#1103;, 115 &#1082;. 1</span><h1>&#1050;&#1088;&#1072;&#1089;&#1086;&#1090;&#1072; &#1076;&#1086; &#1082;&#1086;&#1085;&#1095;&#1080;&#1082;&#1086;&#1074; &#1083;&#1072;&#1087;</h1>
-<p class="lead">&#1041;&#1077;&#1088;&#1077;&#1078;&#1085;&#1099;&#1081; &#1075;&#1088;&#1091;&#1084;&#1080;&#1085;&#1075; &#1076;&#1083;&#1103; &#1089;&#1086;&#1073;&#1072;&#1082; &#1080; &#1082;&#1086;&#1096;&#1077;&#1082; &mdash; &#1091;&#1102;&#1090;&#1085;&#1086;, &#1089;&#1087;&#1086;&#1082;&#1086;&#1081;&#1085;&#1086; &#1080; &#1089; &#1074;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;&#1084; &#1082; &#1093;&#1072;&#1088;&#1072;&#1082;&#1090;&#1077;&#1088;&#1091; &#1087;&#1080;&#1090;&#1086;&#1084;&#1094;&#1072;.</p>
-<a class="btn" href="tel:+79772687492">&#1055;&#1086;&#1079;&#1074;&#1086;&#1085;&#1080;&#1090;&#1100; &#1074; &#1089;&#1072;&#1083;&#1086;&#1085;</a>
+<span class="tag">Москва · м. Коньково</span><h1>&#1050;&#1088;&#1072;&#1089;&#1086;&#1090;&#1072; &#1076;&#1086; &#1082;&#1086;&#1085;&#1095;&#1080;&#1082;&#1086;&#1074; &#1083;&#1072;&#1087;</h1>
+<p class="lead">Профессиональный груминг для собак и кошек. От первой стрижки щенка до комплексного ухода за взрослым питомцем.</p>
+<div class="hero-actions"><a class="btn" href="#contact">Записаться на груминг</a><a class="btn btn-secondary" href="tel:+79772687492">Позвонить</a></div><p class="hero-hours">Ежедневно с 10:00 до 20:00</p>
 </div>
 <div class="art"><img src="assets/illustrations/service-bath-dry-cold-watercolor.png"></div></section><section class="sec"><div class="bento">
 <article class="card"><h3>&#1041;&#1077;&#1079; &#1089;&#1087;&#1077;&#1096;&#1082;&#1080; &#1080; &#1089;&#1090;&#1088;&#1077;&#1089;&#1089;&#1072;</h3>
@@ -110,7 +114,7 @@ nav{font-size:inherit}.gallery img{cursor:zoom-in;transition:transform .2s ease,
 </div></section><section class="sec" id="gallery"><span class="tag">06 &middot; &#1056;&#1072;&#1073;&#1086;&#1090;&#1099;</span><h2>&#1057;&#1072;&#1083;&#1086;&#1085; &#1080; &#1093;&#1074;&#1086;&#1089;&#1090;&#1072;&#1090;&#1099;&#1077; &#1075;&#1086;&#1089;&#1090;&#1080;</h2>
 <div class="gallery">
 <img src="assets/photos/photo-1.jpg"><img src="assets/photos/photo-3.jpg"><img src="assets/photos/photo-4.jpg"><img src="assets/photos/photo-6.jpg">
-</div></section><section class="cta"><h2>&#1047;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077;&#1089;&#1100; &#1085;&#1072; &#1091;&#1076;&#1086;&#1073;&#1085;&#1086;&#1077; &#1074;&#1088;&#1077;&#1084;&#1103;</h2>
+</div></section><section class="cta" id="contact"><h2>&#1047;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077;&#1089;&#1100; &#1085;&#1072; &#1091;&#1076;&#1086;&#1073;&#1085;&#1086;&#1077; &#1074;&#1088;&#1077;&#1084;&#1103;</h2>
 <p>&#1052;&#1086;&#1089;&#1082;&#1074;&#1072;, &#1055;&#1088;&#1086;&#1092;&#1089;&#1086;&#1102;&#1079;&#1085;&#1072;&#1103; &#1091;&#1083;., 115, &#1082;. 1<br>&#1045;&#1078;&#1077;&#1076;&#1085;&#1077;&#1074;&#1085;&#1086;, 10:00&ndash;20:00 &middot; +7 (977) 268-74-92</p>
 <a class="btn" href="tel:+79772687492">&#1055;&#1086;&#1079;&#1074;&#1086;&#1085;&#1080;&#1090;&#1100;</a></section><footer>GroomHub &middot; &#1044;&#1077;&#1084;&#1086;&#1085;&#1089;&#1090;&#1088;&#1072;&#1094;&#1080;&#1086;&#1085;&#1085;&#1099;&#1081; &#1096;&#1072;&#1073;&#1083;&#1086;&#1085;.</footer></main><script>
 const themes=[['watercolor','Акварель'],['hybrid','Гибрид'],['soft','Soft Beauty'],['doodle','Doodle']];
